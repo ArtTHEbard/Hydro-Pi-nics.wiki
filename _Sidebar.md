@@ -13,6 +13,7 @@
 
 * [Weekly Updates](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Weekly-Updates)
 * [Communication](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Communication)
+* [Videos](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Videos)
 
 
 
