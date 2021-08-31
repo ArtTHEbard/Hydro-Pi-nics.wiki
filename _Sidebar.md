@@ -1,3 +1,3 @@
 # Home
 
-*[Home](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki)
+* [Home](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki)
