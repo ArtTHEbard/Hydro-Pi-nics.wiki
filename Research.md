@@ -6,3 +6,8 @@ Has a really nice grow setup but maybe not what we need for the networking side 
 
 https://www.instructables.com/Raspberry-Pi-Powered-IOT-Garden/
 
+### Complete build guide that is a bit extra.
+
+Really great setup and detailed steps for everything from building to programming the Pi and connecting boards. Potentially high budget and some things can definitely be altered. Has some awesome links at the bottom for plant growing.
+
+https://kylegabriel.com/projects/2020/06/automated-hydroponic-system-build.html#Materials_Parts_List
