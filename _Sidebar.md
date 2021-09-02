@@ -1,4 +1,4 @@
-# Hydroo-Pi-Nics
+# Hydro-Pi-Nics
 
 * [Home](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki)
 
