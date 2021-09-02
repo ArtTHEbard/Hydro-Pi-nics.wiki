@@ -2,7 +2,8 @@
 * [Pi Pico Boards](https://www.raspberrypi.org/products/raspberry-pi-pico/) $4
 * Raspberry Pi 3
 
-* [Display](https://www.pishop.us/product/264x176-2-7inch-e-ink-display-hat-for-raspberry-pi/) $20 for the grow side
+* [Display 1](https://www.pishop.us/product/264x176-2-7inch-e-ink-display-hat-for-raspberry-pi/) $20 for the grow side
+* [Display 2](https://www.banggood.com/Geekcreit-IIC-I2C-2004-204-20-x-4-Character-LCD-Display-Screen-Module-Blue-Geekcreit-for-Arduino-products-that-work-with-official-Arduino-boards-p-908616.html?cur_warehouse=CN&rmmds=search&p=ZL272160603365202105&custlinkid=15676100) $6
 
 
 # Materials
