@@ -10,4 +10,9 @@
 
 # Sensors
 * [Sensor Pack](https://www.pishop.us/product/waveshare-sensors-pack/) $40
+
 # Plant Stuff
+
+# Grow Tent
+
+* [Tent](https://www.amazon.com/VIVOSUN-Hydroponic-Observation-Window-Growing/dp/B01DXYMQ9M?ie=UTF8&linkCode=sl1&tag=kylegabriel-20&linkId=64a9b0de28de9fe2f504efa2fdd30323&language=en_US&ref_=as_li_ss_tl) $80 on sale
