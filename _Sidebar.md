@@ -26,4 +26,4 @@
 * [Research](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Research)
 * [Buy-list](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Buy-list)
 * [[Blue Prints]]
-* 
+* [[MindMap]]
