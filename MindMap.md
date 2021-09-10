@@ -6,10 +6,15 @@
 
 ## Acquisition
 
-## Physical Pi Hub
+## Physical
 
-## Logical Pi Hub
+### Physical Pi Hub
 
-## Networking
+### Grow Set Up
 
-## Grow Set Up
+## Logical
+
+### Logical Pi Hub
+
+### Networking
+
