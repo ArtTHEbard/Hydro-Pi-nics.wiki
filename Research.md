@@ -30,3 +30,4 @@ Gabriel, Kyle. "Automated Hydroponic System Build", retrieved at Sept 3rd at:  h
 Whittaker, Ashley. "Raspberry Pi Zero waters your plants and records time-lapse", retrieved Sept 10, 2021 at:
 https://www.raspberrypi.org/blog/raspberry-pi-zero-waters-your-plants-and-records-growth-timelapse/
 
+
