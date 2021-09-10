@@ -1,5 +1,5 @@
 # Literature
-### Intro to Hydroponics
+### Intro to Hydroponics (SJ)
 > This book is a comprehensive beginners guide to hydroponics. This will be useful for us to gain the gardening knowledge in order to better automate the process. 
 
 Baras, Tyler. DIY Hydroponic Gardens : How to Design and Build an Inexpensive System for Growing Plants in Water, Quarto Publishing Group USA, 2018. ProQuest Ebook Central, https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=5345122.
