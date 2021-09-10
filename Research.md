@@ -1,15 +1,22 @@
 # Literature
 # Web Links:
 
-### Interesting smart phone controlled setup. 
+### Interesting smart phone controlled setup. (CM)
 
 Has a really nice grow setup but maybe not what we need for the networking side of things. It also has some 3d printing files for pipes and specific joints. I like the housing unit for the Pi.
 
 Technovation, "Raspberry Pi Powered IOT Garden", retrieved Sept 1, 2021 at:  
 https://www.instructables.com/Raspberry-Pi-Powered-IOT-Garden/
 
-### Complete build guide that is a bit extra.
+### Complete build guide that is a bit extra. (CM)
 
 Really great setup and detailed steps for everything from building to programming the Pi and connecting boards. Potentially high budget and some things can definitely be altered. Has some awesome links at the bottom for plant growing.
 
 Gabriel, Kyle. "Automated Hydroponic System Build", retrieved at Sept 3rd at:  https://kylegabriel.com/projects/2020/06/automated-hydroponic-system-build.html#Materials_Parts_List
+
+### Demonstration of Pi controlled plant watering (SJ)
+
+Another example of Pi sensors working with physical pumps to maintain healthy water levels in a growing environment. Most interesting to our project is the collection of open source Python scripts used in the project. 
+
+Whittaker, Ashley. "Raspberry Pi Zero waters your plants and records time-lapse", retrieved Sept 10, 2021 at:
+https://www.raspberrypi.org/blog/raspberry-pi-zero-waters-your-plants-and-records-growth-timelapse/
