@@ -2,3 +2,14 @@
 
 
 # Notes From Mind Map
+***
+
+## Acquisition
+
+## Physical Pi Hub
+
+## Logical Pi Hub
+
+## Networking
+
+## Grow Set Up
