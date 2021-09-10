@@ -14,6 +14,8 @@ The main hub of the system, a Raspberry Pi 3
 Raspberry Pi IOT sensors for the growing environment. Connects through a circuit board. 
 ### Grow Set Up
 Setting up the actual gardening for the system. Planting seeds, setting up the water pipes, lighting, and tent. 
+### Redundant hardware
+Adding redundant hardware to simulate machine failure and solutions to those issues.
 ***
 ## Logical
 Logical aspects of the project. 
