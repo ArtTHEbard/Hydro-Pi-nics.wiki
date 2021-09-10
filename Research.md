@@ -1,5 +1,10 @@
 # Literature
 # Web Links:
+### Explanation of Cockpit
+
+This article introduces and explains Cockpit, a monitoring service that can be used with Raspberry Pi's. This software is definitely on the list to be used in our project. 
+
+Formy-Duval, Alan, "Manage your Raspberry Pi with Cockpit", accessed at May 19th, 2021: https://opensource.com/article/21/5/raspberry-pi-cockpit
 
 ### Interesting smart phone controlled setup. (CM)
 
@@ -7,11 +12,6 @@ Has a really nice grow setup but maybe not what we need for the networking side 
 
 Technovation, "Raspberry Pi Powered IOT Garden", retrieved Sept 1, 2021 at:  
 https://www.instructables.com/Raspberry-Pi-Powered-IOT-Garden/
-### Explanation of Cockpit
-
-This article introduces and explains Cockpit, a monitoring service that can be used with Raspberry Pi's. This software is definitely on the list to be used in our project. 
-
-Formy-Duval, Alan, "Manage your Raspberry Pi with Cockpit", accessed at May 19th, 2021: https://opensource.com/article/21/5/raspberry-pi-cockpit
 
 ### Complete build guide that is a bit extra. (CM)
 
