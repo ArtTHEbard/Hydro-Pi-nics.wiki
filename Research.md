@@ -1,6 +1,6 @@
 # Literature
 # Web Links:
-### Explanation of Cockpit
+### Explanation of Cockpit (SJ)
 
 This article introduces and explains Cockpit, a monitoring service that can be used with Raspberry Pi's. This software is definitely on the list to be used in our project. 
 
