@@ -6,7 +6,7 @@
 Has a really nice grow setup but maybe not what we need for the networking side of things. It also has some 3d printing files for pipes and specific joints. I like the housing unit for the Pi.
 
 Technovation, "Raspberry Pi Powered IOT Garden", retrieved Sept 1, 2021 at:  
-              https://www.instructables.com/Raspberry-Pi-Powered-IOT-Garden/
+https://www.instructables.com/Raspberry-Pi-Powered-IOT-Garden/
 
 ### Complete build guide that is a bit extra.
 
