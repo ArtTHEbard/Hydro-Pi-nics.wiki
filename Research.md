@@ -3,6 +3,12 @@
 > This book is a comprehensive beginners guide to hydroponics. This will be useful for us to gain the gardening knowledge in order to better automate the process. 
 
 Baras, Tyler. DIY Hydroponic Gardens : How to Design and Build an Inexpensive System for Growing Plants in Water, Quarto Publishing Group USA, 2018. ProQuest Ebook Central, https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=5345122.
+
+### Urban Gardening
+> Highlights the importance of the system and its implications as well as provides information for measuring and controlling nutrients and water conditions for hydroponics. A solid book for looking at the setup of the growing equipment.
+
+Espiritu, Kevin. Field Guide to Urban Gardening : How to Grow Plants, No Matter Where You Live: Raised Beds * Vertical Gardening * Indoor Edibles * Balconies and Rooftops * Hydroponics, Quarto Publishing Group USA, 2019. ProQuest Ebook Central, https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=5774793.
+
 # Web Links:
 ### Explanation of Cockpit (SJ)
 
