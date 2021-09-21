@@ -5,7 +5,7 @@
 |---|---|---|
 | fw01 | Netgate firewall | DHCP, 192.168.1.5 |
 | pi-hub | Raspberry Pi | 192.168.1.10 |
-| management-pi | Raspberry Pi | 10.0.1.15 |
+| management-pi | Raspberry Pi | 192.168.1.15 |
 
 Our first is to configure a local LAN using the Pis and the switch, and to configure the firewall. This goal will be complete when both the Pi-Hub and the Management-Pi can access the internet and each other, and firewall rules are in place. 
 
