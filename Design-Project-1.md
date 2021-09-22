@@ -3,7 +3,7 @@
 
 | Name | Device | IP | 
 |---|---|---|
-| fw01 | Netgate firewall | DHCP, 192.168.1.5 |
+| fw01 | Netgate firewall | DHCP, 192.168.1.1 |
 | pi-hub | Raspberry Pi | 192.168.1.10 |
 | management-pi | Raspberry Pi | 192.168.1.15 |
 
@@ -14,9 +14,23 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
 ## FW01 (SJ)
 ### Initial Configuration
 * Using a hard connection between my laptop and the NetGate's LAN port, I utilized the PFSense web configuration wizard by browsing to 192.168.1.1. 
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Screenshot%202021-09-22%20074946.png)
   * Logged in using default PFSense credentials. 
 * Changed the Admin Password.
-* Configured the WAN interface to use a DHCP address, while the LAN is set to use static addresses within the 192.168.1.0/24 network scheme. 
+* Configured the WAN interface to use a DHCP address, while the LAN is set to use static addresses within the 192.168.1.0/24 network scheme (See table above). 
+* Named the device FW01 and set up a basic domain, hydro.local. 
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Screenshot%202021-09-22%20075118.png)
+* Enabled DNS resolving using the WAN interface. 
+* Kept the rest of the configuration defaults. 
+* Used the Web interface to Update the PFSense software to the latest stable version. 
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Screenshot%202021-09-22%20162209.png)
+
+### VPN Configuration
+* Configured the NetGate to support VPN connections using OpenVPN. 
+### Firewall Rules
 ## PI-Hub
 ### MyKodo
 ### Cockpit
