@@ -11,7 +11,12 @@ Our first is to configure a local LAN using the Pis and the switch, and to confi
 
 Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, respectfully. This goal will be completed when these software applications are accessible.  
 # Configuration Documentation
-## FW01
+## FW01 (SJ)
+### Initial Configuration
+* Using a hard connection between my laptop and the NetGate's LAN port, I utilized the PFSense web configuration wizard by browsing to 192.168.1.1. 
+  * Logged in using default PFSense credentials. 
+* Changed the Admin Password.
+* Configured the WAN interface to use a DHCP address, while the LAN is set to use static addresses within the 192.168.1.0/24 network scheme. 
 ## PI-Hub
 ### MyKodo
 ### Cockpit
