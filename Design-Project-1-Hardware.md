@@ -31,8 +31,8 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
 ### VPN Configuration
 * Configured the NetGate to support VPN connections using OpenVPN. 
 ### Firewall Rules
-## PI-Hub
-### MyKodo
-### Cockpit
-## Management Pi
-### Cockpit
+## PI-Hub & Management PI
+* I hard connected to the Pis using a separate KVM setup. 
+* For Instalation:
+  * Raspbian
+  * Install
