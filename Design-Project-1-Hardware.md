@@ -36,3 +36,7 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
 * For Instalation:
   * Raspbian
   * Install
+* In the Pi Configuration Menu: 
+  * Changed the Hostname to PI-Hub
+  * Changed the password
+  * Enabled SSH and VNC
