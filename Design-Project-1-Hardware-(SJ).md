@@ -19,7 +19,7 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
   * Logged in using default PFSense credentials. 
 * Changed the Admin Password.
 * Configured the WAN interface to use a DHCP address, while the LAN is set to use static addresses within the 192.168.1.0/24 network scheme (See table above). 
-* Named the device FW01 and set up a basic domain, hydro.local. 
+* Named the device FW01 and set up a basic domain, hydro.lan. 
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Screenshot%202021-09-22%20075118.png)
 * Enabled DNS resolving using the WAN interface. 
@@ -30,6 +30,45 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
 
 ### VPN Configuration
 * Configured the NetGate to support VPN connections using OpenVPN. 
+* Created a CA on PFSense
+  * System -> Certificate Manager -> CA
+  * Selected "Add", filled in required information. 
+* Created an OpenVPN server certificate
+  * System -> Certificate Manager -> Certificates
+  * Selected "Add"
+  * Set Method to "Create an internal Certificate"
+  * Filled in required information
+  * Set Certificate Type to "Server Certificate"
+* Configured OpenVPN
+  * VPN -. OpenVPN -> Servers
+  * Selected the "Wizards" tab. 
+  * Set Type of Server to "Local User Access"
+  * Select the created CA
+  * Select the created certificate. 
+  * Set the Tunnel Network Address to 10.0.8.0/24, to give VPN users a pool of available addresses. 
+  * Selected the "Redirect Gateway" option
+  * Set the Local Network to 192.168.1.0/24 
+  * Selected the option to create firewall rules for VPN. 
+* Created OpenVPN Client
+  * VPN -> OpenVPN -> Clients
+  * Selected Add
+  * Under General Information, inputed FW01's IP as the Server Host
+  * Set a VPN username and password.
+  * Under Advanced Settings, selected IPv4 only for Gateway creation. 
+* Installed required packages
+  * System -> Package Manager -> Available Packages
+  * Searched for OpenVPN and installed the `openvpn-client-export` package.
+    * NOTE: This required an update to the latest possible Pfsense software patch. 
+ * Added VPN user
+  * System -> User Manager -> Users
+  * Add new user
+  * Matched Username and Password to account created with the VPN Clinet
+  * Selected to create a new user certificate.
+* Exported User settings
+  * VPN -> OpenVPN
+  * Selected the "Client Export" Tab
+  * Selected the Current Windows Installer 64bit option
+  * Ran the .exe on my computer to install OpenVPN with preconfigured settings. 
 ### Firewall Rules
 ## PI-Hub & Management PI
 * I hard connected to the Pis using a separate KVM setup. 
