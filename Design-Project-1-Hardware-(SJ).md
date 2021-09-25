@@ -82,9 +82,26 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn5.png)
 ### Firewall Rules
+* Firewall rule creation process:
+  * Firewall -> Rules
+  * Select Add
+  * Select rule type (Pass, Block, Reject)
+  * Fill out required information (Protocol, Source, Destination, etc)
+  * Select Save
+* Created Rules:
+  * WAN
+    * Block Private Networks
+    * Block bogon networks
+    * Block ICMP
+    * Block all TCP inbound to LAN
+    * Pass OpenVPN packets
+    * Block SSH from outside LAN
+    * Pass HTTPS packets
+  * LAN
+    * Allow port 80 and 443 traffic out.
 ## PI-Hub & Management PI
 * I hard connected to the Pis using a separate KVM setup. 
-* For Instalation:
+* For Installation:
   * Raspbian
   * Install
 * In the Pi Configuration Menu: 
