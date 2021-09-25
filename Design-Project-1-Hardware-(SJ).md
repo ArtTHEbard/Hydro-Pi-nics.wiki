@@ -33,14 +33,18 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
 * Created a CA on PFSense
   * System -> Certificate Manager -> CA
   * Selected "Add", filled in required information. 
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn.5.png)
 * Created an OpenVPN server certificate
   * System -> Certificate Manager -> Certificates
   * Selected "Add"
   * Set Method to "Create an internal Certificate"
   * Filled in required information
   * Set Certificate Type to "Server Certificate"
+
+
 * Configured OpenVPN
-  * VPN -. OpenVPN -> Servers
+  * VPN -> OpenVPN -> Servers
   * Selected the "Wizards" tab. 
   * Set Type of Server to "Local User Access"
   * Select the created CA
@@ -49,26 +53,34 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
   * Selected the "Redirect Gateway" option
   * Set the Local Network to 192.168.1.0/24 
   * Selected the option to create firewall rules for VPN. 
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn1.png)
 * Created OpenVPN Client
   * VPN -> OpenVPN -> Clients
   * Selected Add
   * Under General Information, inputed FW01's IP as the Server Host
   * Set a VPN username and password.
-  * Under Advanced Settings, selected IPv4 only for Gateway creation. 
+  * Under Advanced Settings, selected IPv4 only for Gateway creation.
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn2.png) 
 * Installed required packages
   * System -> Package Manager -> Available Packages
   * Searched for OpenVPN and installed the `openvpn-client-export` package.
     * NOTE: This required an update to the latest possible Pfsense software patch. 
- * Added VPN user
+* Added VPN user
   * System -> User Manager -> Users
   * Add new user
   * Matched Username and Password to account created with the VPN Clinet
   * Selected to create a new user certificate.
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn3.png)
 * Exported User settings
   * VPN -> OpenVPN
   * Selected the "Client Export" Tab
   * Selected the Current Windows Installer 64bit option
   * Ran the .exe on my computer to install OpenVPN with preconfigured settings. 
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn5.png)
 ### Firewall Rules
 ## PI-Hub & Management PI
 * I hard connected to the Pis using a separate KVM setup. 
