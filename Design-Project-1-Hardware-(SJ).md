@@ -108,3 +108,13 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
   * Changed the Hostname to PI-Hub or PI-Management
   * Changed the password
   * Enabled SSH and VNC
+* In CLI from VPN SSH
+  * Installed dnsutils (`sudo apt-get dnsutils`) to verify DNS was functioning properly. 
+  * Created an admin user for both connor and I.
+    * `sudo adduser sjohnson`
+    * `sudo visudo`
+      * Add users under sudo section. 
+  * Ran ping tests to verify connection:
+    * FW01
+    * Pis between each other
+    * Pis to google.com
