@@ -1,6 +1,6 @@
 ## Expanding disk space
 
-We need to make sure that the Pis have all of there storage available. This step will ensure that the rest of the storage can be used.
+We need to make sure that the Pis have all of there storage available. This step will ensure that the rest of the storage can be used. 
 
 ```
 sudo raspi-congif
@@ -12,6 +12,8 @@ advanced file systems
 finish
 
 It will now restart
+This needs to be doen on both Pis
+
 
 ## PI Hub
 
