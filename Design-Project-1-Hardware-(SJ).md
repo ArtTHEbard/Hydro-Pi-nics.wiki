@@ -118,3 +118,9 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
     * FW01
     * Pis between each other
     * Pis to google.com
+## VNC Viewer
+### Account creation
+* I created a new email and VNC account for Connor and I to access the Pis from outside the Champlain network.
+* Using VNC installation software, Connor and I installed VNC in our devices.
+* On each PI, I signed in to the VNC account, and enabled Cloud access. 
+* From out VNC Viewer apps, we could now connect remotely to our Pis.
