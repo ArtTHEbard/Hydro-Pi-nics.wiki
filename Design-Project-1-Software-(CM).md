@@ -24,7 +24,7 @@ To install Cockpit use the following commands
 sudo apt install cockpit
 systemctl status cockpit.socket 
 ```
-image 1
+The rest of this is done in Pi Management
 
 
 ## Pi-MAnagement
@@ -46,19 +46,4 @@ Now browser to the managment ip address with port 9090. Log in and select the bo
 
 ## Errors
 
-The proper disk space was not given with the install of raspian so we needed to fix this. I set it as step one as it is less of an error and more of a step that needs to be done. 
-## Expanding disk space
-
-We need to make sure that the Pis have all of there storage available. This step will ensure that the rest of the storage can be used. 
-
-```
-sudo raspi-congif
-```
-Then select the following in the menu 
-
-advanced options 
-advanced file systems
-finish
-
-It will now restart
-This needs to be doen on both Pis
+The Pi's hard drives were  partitioned wrong out of the box and we needed to repartitions them to access the full 32 gbs. 
