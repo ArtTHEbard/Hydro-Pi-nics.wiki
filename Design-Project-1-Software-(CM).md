@@ -40,7 +40,7 @@ systemctl status cockpit.socket
 ```
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/CP%201.PNG)
 
-Now browser to the managment ip address with port 9090. Log in and select the box that gives your permissions in the manager. navigate to dashboard and seleted add new server and enter the info for pi-hub
+Now browser to the management ip address with port 9090. Log in and select the box that gives your permissions in the manager. navigate to dashboard and select add new server and enter the info for pi-hub
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/CP%202.PNG)
 
