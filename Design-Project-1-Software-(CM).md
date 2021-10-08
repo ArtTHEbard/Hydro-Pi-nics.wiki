@@ -10,10 +10,11 @@ curl -L https://kizniche.github.io/Mycodo/install | bash
 
 mycodo install
 
-Once the instilation is complete navigate to the address that is given at the end of the install. In this case it was 192.168.1.104 and create a new user for mycodo. 
+Once the instilation is complete navigate to the address that is given at the end of the install. In this case it was 192.168.1.104 and create a new user for Mycodo. 
 
 mycodo image 
 
+This is as far as we can go without setting up the inputs which we will be doing later on once we get the required equipment. 
 
 ### Cockpit Client
 
