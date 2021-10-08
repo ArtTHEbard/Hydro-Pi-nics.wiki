@@ -1,3 +1,50 @@
+## PI Hub
+
+### MYKodo
+
+The installation with the following commands. This may take some time.
+
+```
+curl -L https://kizniche.github.io/Mycodo/install | bash
+```
+
+mycodo install
+
+Once the instilation is complete navigate to the address that is given at the end of the install. In this case it was 192.168.1.104 and create a new user for mycodo. 
+
+mycodo image 
+
+
+### Cockpit Client
+
+To install Cockpit use the following commands 
+
+```
+sudo apt install cockpit
+systemctl status cockpit.socket 
+```
+image 1
+
+
+## Pi-MAnagement
+
+### Cockpit Controller
+
+
+To install Cockpit use the following commands 
+
+```
+sudo apt install cockpit
+systemctl status cockpit.socket 
+```
+
+Now browser to the managment ip address with port 9090. Log in and select the box that gives your permissions in the manager. navigate to dashboard and seleted add new server and enter the info for pi-hub
+
+image cockpit dash
+
+## Errors
+
+The proper disk space was not given with the install of raspian so we needed to fix this. I set it as step one as it is less of an error and more of a step that needs to be done. 
 ## Expanding disk space
 
 We need to make sure that the Pis have all of there storage available. This step will ensure that the rest of the storage can be used. 
@@ -13,24 +60,3 @@ finish
 
 It will now restart
 This needs to be doen on both Pis
-
-
-## PI Hub
-
-### MYKodo
-
-### Cockpit Client
-
-To install Cockpit use the following commands 
-
-```
-sudo apt update
-sudo apt upgrade
-
-```
-## Pi-MAnagement
-### Cockpit Controller
-
-## Errors
-
-The proper disk space was not given with the install of raspian so we needed to fix this. I set it as step one as it is less of an error and more of a step that needs to be done. 
