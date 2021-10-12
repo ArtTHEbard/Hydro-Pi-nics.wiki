@@ -12,3 +12,5 @@
 
 [[Design Project 1 Software (CM)]]
 
+## References
+[Refences for Software and Hardware install.](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Research#install-guides-and-code)
