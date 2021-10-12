@@ -4,6 +4,11 @@
 * Configure our sensor program, MyKodo, onto our Pi-Hub Pi.
 * Configure our management service, Cockpit, on both Pi-Hub and Pi-management. 
 
+## Project Board
+[DC1 Kanban](https://github.com/ArtTHEbard/Hydro-Pi-nics/projects/1)
+
+## Build Docs
 [[Design Project 1 Hardware (SJ)]]
 
 [[Design Project 1 Software (CM)]]
+
