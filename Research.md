@@ -41,4 +41,7 @@ https://www.raspberrypi.org/blog/raspberry-pi-zero-waters-your-plants-and-record
 > Great build of the nutrient pump system done on a budget. Fully compatible with mycodo.
 https://www.anyleaf.org/blog/project:-building-an-automatic-ph-doser
 
+### Configuring PFSense
 
+> Docs provided by Netgate to set up Pfsense on the router.
+https://docs.netgate.com/pfsense/en/latest/config/index.html
