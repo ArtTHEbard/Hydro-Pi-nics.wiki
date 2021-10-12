@@ -47,3 +47,5 @@ https://www.anyleaf.org/blog/project:-building-an-automatic-ph-doser
 > Mycodo install guide 
 https://kizniche.github.io/Mycodo/
 
+> Cockpit install guide
+https://cockpit-project.org/running
