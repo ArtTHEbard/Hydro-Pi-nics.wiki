@@ -49,3 +49,6 @@ https://kizniche.github.io/Mycodo/
 
 > Cockpit install guide
 https://cockpit-project.org/running
+
+> PFSense Configuration
+https://docs.netgate.com/pfsense/en/latest/config/index.html
