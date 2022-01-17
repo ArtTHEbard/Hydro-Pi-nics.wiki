@@ -11,9 +11,9 @@
 
 ## Weekly Update and Notes
 
-* [Weekly Updates](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Weekly-Updates)
-* [Communication](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Communication)
-* [Videos](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Videos)
+* [[Weekly Reflections (SJ)]]
+* [[Weekly Reflections (CM)]]
+* [Videos](https://drive.google.com/drive/u/1/folders/1aHh634RI-oeo9b7kGI9pHVdVM2l6Akg-)
 * [Dependencies](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Dependencies)
 
 
