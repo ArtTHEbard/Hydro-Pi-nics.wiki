@@ -1,5 +1,5 @@
 # Growing Environment
-[Growing Base]
+[[Growing Base]]
 [Planting Seedlings]
 ***
 # Sensors
