@@ -17,7 +17,8 @@
 * [Dependencies](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Dependencies)
 
 
-
+## Documentation
+* [Documentation Hub](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Dochub)
 
 ## Resources
 
