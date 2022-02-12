@@ -1,1 +1,16 @@
 # Programming the Float Sensor
+
+The float sensor is a small, waterproof sensor that we will be using to give readings about the water level in the basin. It sends out a boolean value based on the angle of the sensor arm. 
+### Hardware
+* Using a combination of female to female and male to male ribbon cables, I connected the float sensors two pins to the Pics pin 14 and 16(Ground). 
+
+### Programming
+My current code package for the senor:
+```
+import RPi.GPIO as GPIO
+import time
+GPIO.setmode(GPIO. BCM) GPIO.setup (23, GPIO.IN, pull_up_down=GPIO. PUD_UP) while True:
+input_state = GPIO. input (23 ) if input_state False:
+print('Button Pressed')
+time.sleep(0.2)
+```
