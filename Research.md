@@ -55,3 +55,7 @@ https://cockpit-project.org/running
 
 > PFSense Configuration
 https://docs.netgate.com/pfsense/en/latest/config/index.html
+
+# IMP 1
+> Pi Pinout Info
+https://pinout.xyz
