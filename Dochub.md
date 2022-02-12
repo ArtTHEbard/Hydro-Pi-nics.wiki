@@ -1,6 +1,6 @@
 # Growing Environment
 [[Growing Base]]
-[Planting Seedlings]
+[[Planting Seedlings]]
 ***
 # Sensors
 [Float Sensor](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/float)
