@@ -22,3 +22,5 @@
 [[Planting Seedlings]]
 
 [[Float Sensor]]
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220212_182115512.MP.jpg)
