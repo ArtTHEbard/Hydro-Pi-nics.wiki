@@ -1,2 +1,4 @@
 ## Planting the Seedlings
+
+Our first round of seedlings we sowed was Bok choy (also known as Pak Choi). To start the seedlings we put 2-3 seeds in each hole of the rock wool. We planted almost double the number we needed so we could select the strongest. One the rockwool is full of seed we placed in in a tray and poured enough water to make the wool completely damp and have about an eight of an inch of water in the bottom of the tray. These seedlings will sit in this tray until they begin to show true leaves and then we will transition them to hydroponics setup. We have a heat mat underneath of the tray in case we notice the temperature dropping to low. At this stage the seeds do not need light and as such we do not have the grow lamp turned on. 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220212_182144425.MP.jpg)
