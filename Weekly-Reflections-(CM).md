@@ -7,5 +7,8 @@ This week Sam and I went to a few local stores to look at more hydroponics equip
 
 This week we got the space on campus and we moved a good amount of things up to there. We set up what we had and got the space ready for building the grow system. We are also still in the process of trying to get the anyleaf controller still. I worked on setting up the bread boards for the more basic input controllers we have. I have began looking into plants to purchase and how to transition them into the water solution as we do not have time to grow them from seedlings. This following week we plan to have the build phase of the grow setup and hopefully we will get that up and running. Again the chip shortage is putting a wrench in our plans but we have alternative workarounds we are considering.
 # Week 4
+
+This week we got the growing systems into a working form and staged everything to be joined more permanently. We also ended up purchasing our second choice for the monitoring system for atlas. It is a much nicer product but is more money and less open source. Growing finally started this week as well with the planting of Bok Choy seeds into our rockwool medium. We also worked on some of the sensors and now have one working sensor for the water level.
+Now that we have a work space we are making good progress towards our goal. Another big thing we did this week was meet with different faculty members to show what our project is and talk about the big picture of this type of system and how it can tie together different aspects of champlains teachings. I am very happy to be getting my hands working and putting all the pieces together.  
 # Week 5
 # Week 6
