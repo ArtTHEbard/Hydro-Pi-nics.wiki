@@ -27,3 +27,7 @@ In the Mycodo software, navigate to the Setup --> Input. In the Select Input dro
 Once the Input adds to the list, select the cog icon and input the following settings.
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/settings.png)
+
+Select the Data Tab and Navigate to the default dashboard or the dashboard you created.  Select Add Widget. Enter the following Widget settings, and select Apply. 
+
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Dash.png)
