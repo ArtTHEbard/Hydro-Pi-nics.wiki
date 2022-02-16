@@ -28,6 +28,6 @@ Once the Input adds to the list, select the cog icon and input the following set
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/settings.png)
 
-Select the Data Tab and Navigate to the default dashboard or the dashboard you created.  Select Add Widget. Enter the following Widget settings, and select Apply. 
+Select the Data Tab and Navigate to the default dashboard or the dashboard you created.  Select Add Widget. Enter the following Widget settings, and select Save. 
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Dash.png)
