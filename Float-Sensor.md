@@ -5,7 +5,7 @@ The float sensor is a small, waterproof sensor that we will be using to give rea
 * Using a combination of female to female and male to male ribbon cables, I connected the float sensors two pins to the Pics pin 14 and 16(Ground). 
 
 ### Programming
-My current code package for the senor:
+My current code package for testing the senor:
 ```
 import RPi.GPIO as GPIO
 import time
