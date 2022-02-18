@@ -31,3 +31,8 @@ Once the Input adds to the list, select the cog icon and input the following set
 Select the Data Tab and Navigate to the default dashboard or the dashboard you created.  Select Add Widget. Enter the following Widget settings, and select Save. 
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Dash.png)
+
+### Install
+Using rubber gromets, we installed the float sensor in the side of our water basin through a hole we drilled. After testing the basin with standing water, we used FlexSeal to ensure that the sensor inclusion did not compromise the watertightness of the basin. 
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220217_163035091.MP.jpg)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220217_163040464.MP.jpg)
