@@ -40,3 +40,14 @@ while True:
                 GPIO.cleanup()
                 sys.exit()
 ```
+After seeing that this code was successful, an integration to Mycodo was conducted. 
+
+## Mycodo Integration
+In order to integrate the sensor into the Mycodo Software, we navigated to the Data -> Inputs section and selected Generic Hall Flow Meter from the drop down menu.
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/flow-input.png)
+We used the following settings according to the flow sensors data chart. 
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/flow-meas.png)
+Once that configuration was complete, I went to our dashboard and added a new Gauge (Solid) widget to the dashboard. I entered the following settings into the widget configuration. 
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/flow-settings.png)
+Once this was complete, my dashboard widget accurately displayed the sensor data coming from the flow sensor. 
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/flow%20dash.png)
