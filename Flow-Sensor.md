@@ -42,7 +42,7 @@ while True:
 ```
 After seeing that this code was successful, an integration to Mycodo was conducted. 
 
-## Mycodo Integration
+## Mycodo Integration (DEPRECIATED)
 In order to integrate the sensor into the Mycodo Software, we navigated to the Data -> Inputs section and selected Generic Hall Flow Meter from the drop down menu.
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/flow-input.png)
 We used the following settings according to the flow sensors data chart. 
