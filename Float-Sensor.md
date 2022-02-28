@@ -19,7 +19,7 @@ time.sleep(0.2)
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220212_182122083.MP.jpg)
 
-### MyCodo Configuration
+### MyCodo Configuration (DEPRECIATED)
 In the Mycodo software, navigate to the Setup --> Input. In the Select Input dropdown, select "Raspberry Pi: GPIO State Sensor". 
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/inputs.png)
