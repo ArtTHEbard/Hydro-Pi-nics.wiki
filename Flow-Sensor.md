@@ -1,6 +1,8 @@
 ## Configuration
 This sensor is used to measure the flow of water running through the system and to ensure that water is constantly flowing, which is crucial to the operation of the hydroponic system. 
 
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220217_163049377.MP.jpg)
+
 The following code was used to initially test the sensor before attempting an integration into Mycodo:
 ```
 #!/usr/bin/python
