@@ -3,7 +3,7 @@ This sensor is used to measure the flow of water running through the system and 
 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220217_163049377.MP.jpg)
 
-The following code was used to initially test the sensor before attempting an integration into Mycodo:
+The following code was used to initially test the sensor and to pipe the data up to ThingSpeak:
 ```
 #!/usr/bin/python
 import RPi.GPIO as GPIO
