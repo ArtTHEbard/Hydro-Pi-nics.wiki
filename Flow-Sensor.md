@@ -7,7 +7,7 @@ The following code was used to initially test the sensor and to pipe the data up
 ```
 #!/usr/bin/python
 import RPi.GPIO as GPIO
-import time, sys, os
+import time, sys, os, httplib, urllib
 
 FLOW_SENSOR_GPIO = 14
 
@@ -23,26 +23,34 @@ def countPulse(chennel):
                 count = count+1
 
 GPIO.add_event_detect(FLOW_SENSOR_GPIO, GPIO.FALLING, callback=countPulse)
-
+key = "ZN6R5LVF4C606H6N"
 while True:
-        try:
+      
                 start_counter = 1
                 time.sleep(1)
                 start_counter = 0
                 flow = (count / 7.5)
                 t = time.localtime()
                 current_time = time.strftime("%H:%M:%S", t)
-                print("The time is: " + current_time + " The flow is: - 
-                %.3f Liter/min" % (flow))
-                count = 0
-                time.sleep(5)
-                os.system('clear')
-        except KeyboardInterrupt:
-                print('\nkeyboard interrupt!')
-                GPIO.cleanup()
-                sys.exit()
+                params= urllib.urlencode({'field1':flow,'key':key})
+                headers={"Content-type":"application/x-www-form-urlencoded","Accept":"text/plain"}
+                conn = httplib.HTTPConnection("api.thingspeak.com:80")
+                try:
+                    conn.request("POST","/update",params,headers)
+                    response=conn.getresponse()
+                    print("The time is: " + current_time + " The flow is: %.3f Liter/min" % (flow))
+                    print(response.status, response.reason)
+                    data = response.read()
+                    count = 0
+                    time.sleep(5)
+                    conn.close()
+                except KeyboardInterrupt:
+                    print("Done")
+                    GPIO.cleanup()
+                    sys.exit()
+        
 ```
-After seeing that this code was successful, an integration to Mycodo was conducted. 
+After seeing that this code was successful, run the Python script using `python water_flow.py`.  The terminal should show the reading and a HTTP 200 OK Message. The data should be displayed on ThingSpeak. 
 
 ## Mycodo Integration (DEPRECIATED)
 In order to integrate the sensor into the Mycodo Software, we navigated to the Data -> Inputs section and selected Generic Hall Flow Meter from the drop down menu.
