@@ -59,3 +59,7 @@ https://docs.netgate.com/pfsense/en/latest/config/index.html
 # IMP 1
 > Pi Pinout Info
 https://pinout.xyz
+
+# Imp 2
+> Thingspeak rpi guide
+https://iotdesignpro.com/projects/how-to-send-data-to-thingspeak-cloud-using-raspberry-pi
