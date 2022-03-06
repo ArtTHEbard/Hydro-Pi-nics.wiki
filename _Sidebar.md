@@ -7,7 +7,7 @@
 * [Design Project 1](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Design-Project-1)
 * [Design Project 2](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Design-Project-2)
 * [Implementation Project 1](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/IMP1)
-
+* [Implementation Project 2](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/IMP2)
 
 ## Weekly Update and Notes
 
