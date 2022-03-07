@@ -16,3 +16,6 @@ This week we integrated sensors into our hydroponics system I checked for watert
 # Week 6
 
 Week 6 consisted of drilling holes and rethinking a good portion of our operation. We finally got our monitoring package in and we found that it uses an open cloud service called ThingSpeak. We are tooling around with the idea of switching everything over to this service as it has a number of benefits and seems to be very compatible with a very large array of IoT devices. The sensors we currently have working could be switched over to this service with a few edits to the python code Sam has been working on. We are also waiting on the seedlings still but have been adding nutrients and additional lighting to increase the growth rate.
+# Week 7
+
+This week we got Thingspeak starting to work and have gotten some sensors working with that instead of mycodo. We also ran water though the whole system for the first time and for the most part everything held. There are still a few small sections that need to be tweaked in order to get the water safely flowing. We also have used the pump and the flow meter in conjunction. The seedlings are showing true leaves and will be transferred over this week from the tray to the grow setup.  We have been testing the water PH and nutrients as well and the conditions we have will be good for growth. 
