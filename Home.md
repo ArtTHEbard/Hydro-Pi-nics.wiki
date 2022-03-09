@@ -1,5 +1,6 @@
 ### Welcome to the Hydro-Pi-nics wiki!
 **A Champlain College Capstone by Connor Merchant and Sam Johnson**
+Sensor Website: https://artthebard.github.io/Hydro-Pi-nics/
 
 ## Abstract
 > As our planet is losing both the climate and the space to sustain modern farming at an alarming rate, the need for alternative forms of crop growth is paramount.  One answer to this issue is hydroponic growing, a sustainable method of farming that forgoes the need for soil.  In an effort to further improve upon this innovative method, this capstone aims to merge the worlds of technology and farming together by utilizing IoT devices to monitor and control a hydroponic growing environment. By implementing automation and network security into hydroponics, we hope to develop a system that is both sustainable and effective, while also lowering the bar of entry that normally is associated with growing edible food. 
