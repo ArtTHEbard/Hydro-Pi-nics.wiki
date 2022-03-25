@@ -19,3 +19,11 @@ Week 6 consisted of drilling holes and rethinking a good portion of our operatio
 # Week 7
 
 This week we got Thingspeak starting to work and have gotten some sensors working with that instead of mycodo. We also ran water though the whole system for the first time and for the most part everything held. There are still a few small sections that need to be tweaked in order to get the water safely flowing. We also have used the pump and the flow meter in conjunction. The seedlings are showing true leaves and will be transferred over this week from the tray to the grow setup.  We have been testing the water PH and nutrients as well and the conditions we have will be good for growth. 
+
+# Week 8
+
+Week 8 we did a live run of water through the systems as well as integrated the sensors into the water basin. We need to get an adjustible pump to allow for less overall water into the system. We also worked on getting the arduino sensors working well with thingspeak. This is the last stage of building and implementing things. Next week we will be fully monitored and growing. 
+
+# Week 9/10 
+
+Over spring break I kept and eye on the plants and ensured they were getting what they needed. The week following spring break we transferred the plants into the tubes and installed the new pump and water distribution system. The plants are now fully automated for watering and lighting. From here we are planning on making adjustments and adding additional features but for the time being the system is working fully. I also planted lettuce seeds and hopefully we will be able to grown an additional type of crop for this project. 
