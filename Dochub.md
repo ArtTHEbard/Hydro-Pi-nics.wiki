@@ -9,6 +9,8 @@
 [[Flow Sensor]]
 
 [[ThingSpeak]]
+
+[[Atlas Sensors]]
 ***
 # Network Environment
 [Hardware](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Design-Project-1-Hardware-%28SJ%29)
