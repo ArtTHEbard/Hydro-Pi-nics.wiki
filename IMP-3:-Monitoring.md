@@ -1,4 +1,4 @@
-# IMP 2: Testing
+
 ## Deliverable Statement 
 Sprint Overview:
 
