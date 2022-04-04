@@ -27,3 +27,8 @@ Week 8 we did a live run of water through the systems as well as integrated the 
 # Week 9/10 
 
 Over spring break I kept and eye on the plants and ensured they were getting what they needed. The week following spring break we transferred the plants into the tubes and installed the new pump and water distribution system. The plants are now fully automated for watering and lighting. From here we are planning on making adjustments and adding additional features but for the time being the system is working fully. I also planted lettuce seeds and hopefully we will be able to grown an additional type of crop for this project. 
+
+
+# Week 10 
+
+This week we ran the water system full time and I have been doing daily checks to see if leaks are occurring. We have had really good plant growth and minimal leaks. The system is up and running and now we can focus on adding on the extras and monitoring the plants. This week we had a networking issue that we had to work out. The next step is playing around with alerts and possibly a twitter bot. I will also be researching alternative pipe configurations and plants to grow. I am very happy with where the project is currently at. 
