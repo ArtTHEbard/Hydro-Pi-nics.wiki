@@ -1,4 +1,4 @@
-## Future Possible Additions
+# Future Possible Additions
 This page is to document possible paths for future additions to the project. The ideas and objectives listed in this page are either ideas that we could not fit into our current time frame, or rather objectives that could not be completed due to our switch from Mycodo to Thingspeak. 
 
 ### Mycodo Integration
