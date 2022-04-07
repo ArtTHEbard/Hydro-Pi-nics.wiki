@@ -20,6 +20,7 @@
 
 ## Documentation
 * [Documentation Hub](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/Dochub)
+* [[Future Additions]]
 
 ## Resources
 
