@@ -124,3 +124,6 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
 * Using VNC installation software, Connor and I installed VNC in our devices.
 * On each PI, I signed in to the VNC account, and enabled Cloud access. 
 * From out VNC Viewer apps, we could now connect remotely to our Pis.
+
+### Hardware Update (4/01/2022)
+* Over the course of the project, the Netgate device stopped functioning properly, and we were forced to implement a Mikrotik hAp mini router into the environment to serve as a firewall, Wi-Fi provider, and network gateway for our growing environment network. The router was configured using the basic Mikrotik setup wizard, and the same firewall rules mentioned above were implemented. Optimally, the Netgate Router would be used in a replication effort, using the instructions above. 
