@@ -19,3 +19,7 @@ image of the floraflex
 An addition framework of pvc pipes was used to create  a framework for us to elevate the growing lights. These two lights are seedling lights, one is running on an internal timer to turn it on and off, the other is being controlled by a simple electrical time. Ideally the lights would be replaced with a more comprehensive grow light that it run in conjunction with smart power strip that we can control with thingspeak or another IoT management system. 
 
 image of full build
+
+
+The sensors and pi systems required to run everything are placed inside of 2 water resistant boxes that can be easily relocated.
+
