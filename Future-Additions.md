@@ -17,17 +17,23 @@ The lighting system and pump are currently not being controlled by the IoT syste
 
 ### Successive Harvesting
 
-Our system is currently all harvested in one go and then it starts over from scratch. We would like to see the system be used with successive harvesting where seedling growth and harvesting is staggered so that small batches of produce can be harvested weekly and resewn with fresh seedlings. This would be a bit more hands on in terms of physical work but it would allow for a more steady stream of food to be produced. 
+Our system is currently all harvested in one go and then it starts over from scratch. We would like to see the system be used with successive harvesting where seedling growth and harvesting is staggered so that small batches of produce can be harvested weekly and resewn with fresh seedlings. This would be a bit more hands on in terms of physical work but it would allow for a more steady stream of food to be produced.
 
 ### Improved lighting
 
-### Redundant Controls
+The lights we are currently using are my personal seedling lights and as such may not be staying with the grow system. These lights are also not designed for full life cycles of plants. A more complete and powerful lighting system would be an amazing addition to the system as it would definitely increase overall plant growth. 
 
 ### WebCam Integration/Champhydro twitter bot
 
 ### Basin and Sensor Rebuild
 
+Our basin is a functional proof of concept for this project. Currently it works well for our needs but there are a number of QOL upgrades that could be made. The biggest two being a proper housing for the internal sensors, and dosing port for adjusting the water. These two things would not be a massive undertaking however if done could increase accuracy of readings as well as making the water easier to adjust. A new basin could also be looked into as the current one is more of a product of our working space than of choice. We would also suggest that a second float sensor be installed to monitor the exact level of the water instead of simply one the notifies you if the water is drastically lower than it should be.
+
 ### Long Term Logging of Data
 
 ### Network Monitoring
+
+### Seedling Growing Area
+
+Currently the seedlings are not in an optimal growing area and are resting on top of the basin as it gives some access to the growing lights. It would be very beneficial to have the seedlings in a proper tray with a heat mat and there own dedicated light. 
 
