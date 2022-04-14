@@ -7,5 +7,15 @@ The growing base consists of 4 2" pvc tubes connected and then funneled into a 2
 Here you can see the pvc stand that is supporting the actually growing tubes. This could be done with anything sturdy enough to hold up the pipes. In the future I may look into a wooden rack that is separate from the basin. However this setup allows us to keep all of the water above the basin in case of any leaks. 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220207_200134435.MP.jpg)
 
-This section shows the step down from 2" to 3/4" pvc that will drain into our basin. The pipe with 4 small holes will eventually be turned into the feeding reservoir. 
+This section shows the step down from 2" to 3/4" pvc that will drain into our basin while the lid is on. 
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220212_182109445.MP.jpg)
+
+The water distribution system is a floraflex quick disconnect pipe system that has 8 feed tubes. we have 2 tubes running into each growing pipe. The floraflex is piped directly to the pump in the basin and the flow sensor is integrated into the pipe so we can monitor exactly how much water is flowing into the grow pipes. Currently we are using 4 pipes to grow but this system has capacity for 8 separate outputs.
+
+image of the floraflex
+
+
+
+An addition framework of pvc pipes was used to create  a framework for us to elevate the growing lights. These two lights are seedling lights, one is running on an internal timer to turn it on and off, the other is being controlled by a simple electrical time. Ideally the lights would be replaced with a more comprehensive grow light that it run in conjunction with smart power strip that we can control with thingspeak or another IoT management system. 
+
+image of full build
