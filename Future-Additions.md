@@ -6,3 +6,22 @@ We were not able to utilize Mycodo due to part availability forcing us to use th
 
 ### Automation
 Another aspect of our project that was lost was automation in terms of water dosing. Due to our need to move to Thingspeak, which has a read time of 15 seconds, and the network issues created by attempting to perform constant monitoring with Thingspeak made automatic PH and EC adjustments impossible. If Mycodo could be revived, the path towards full automation would be opened.
+
+### Increase Capacity
+
+### Integrated Lights and Pump
+
+### Successive Harvesting
+
+### Improved lighting
+
+### Redundant Controls
+
+### WebCam Integration/Champhydro twitter bot
+
+### Basin and Sensor Rebuild
+
+### Long Term Logging of Data
+
+### Network Monitoring
+
