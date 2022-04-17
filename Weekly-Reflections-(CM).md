@@ -37,4 +37,5 @@ This week we ran the water system full time and I have been doing daily checks t
 
 This was a big week for our project for the first time the system ran the entire week without having to mess with it or shut it down. The plants are looking amazing and doing very well. I had a chance to network at the trustees dinner and told a few people about our project and found someone who seemed very interested in supporting the project. I also talked to some students who may be willing to pick up this project. I am super happy with how this project has come along I only wish we had more time to work on it and makes something more out of it. On a side note the system worked as intended today and it sent a low water alert as we had used enough water with the plants to trip the switch which was fantastic news once we realized we did not have a leak. 
 
-# Week 12 went by with not much change. Sam and I have been working on polishing documentation as well as writing down all of the possible improvements to the project. 
+# Week 12
+This week went by with not much change our project is very close to being finished. Sam and I have been working on polishing documentation as well as writing down all of the possible improvements to the project. The plants are happy and healthy and we had to add more water to the system other than that things are wrapping up for the most part.
