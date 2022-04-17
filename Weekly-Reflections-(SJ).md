@@ -20,3 +20,6 @@ sharable data we can export and share.
 
 # Week 11
 This week was the first week that the grow setup truly ran by itself, without us shutting it down for one reason or another.    The results have been very pleasing! The plants are healthy and strong, and we are rapidly approaching a harvest. The new seedlings are coming along nicely, and out focus has now gone to working on documentation in Ernest and polish. I'm very happy about how this project has progressed and am a little sad that it's coming to a close. 
+
+# Week 12
+This week was the slowest week for the project, as we are in our monitor phase and waiting for a harvest. We have been working hard on documentation and fleshing out future paths for the project, as well as personally making contacts on the lower classes as potential candidates to carry the project forward into the future. Our next step forward is going to be an overhaul of accounts and passwords in the system to begin to scrub Connor and I's personal presence from the project, in order to instil a more universal account and password scheme to pass on to future project managers.
