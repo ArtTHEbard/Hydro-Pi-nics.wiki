@@ -23,7 +23,9 @@ Our system is currently all harvested in one go and then it starts over from scr
 
 The lights we are currently using are my personal seedling lights and as such may not be staying with the grow system. These lights are also not designed for full life cycles of plants. A more complete and powerful lighting system would be an amazing addition to the system as it would definitely increase overall plant growth. 
 
-### WebCam Integration/Champhydro twitter bot
+### WebCam Integration
+
+ThingSpeak does not support live webcam monitoring, and we were unable to use Motion on the Pi to have a live monitoring solution using a webcam. Mycodo does support a webcam being utilized, however the Pi quickly became overloaded with the webcam utilization along side with the Mycodo software. A future project objective could be to create a solution for a webcam integration, whether that be through Mycodo or through another service to allow for the feed to be visible from outside the network. 
 
 ### Basin and Sensor Rebuild
 
@@ -31,7 +33,11 @@ Our basin is a functional proof of concept for this project. Currently it works 
 
 ### Long Term Logging of Data
 
+We are currently logging all of our sensor data and plan to export data sheets containing the collected data. As the project progresses, the continued collection of this data is a must. 
+
 ### Network Monitoring
+
+Another future path for project advancement is to further flesh out and strengthen the network that controls the system. Possible ideas could be a lightweight IDS and logging system for the systems, a dedicated workstation for monitoring and log collection, and possible a storage device for logs. I believe that an upgraded switch would be the only step necessary for this change to occur. 
 
 ### Seedling Growing Area
 
