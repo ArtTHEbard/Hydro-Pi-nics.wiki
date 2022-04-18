@@ -41,9 +41,19 @@ https://www.raspberrypi.org/blog/raspberry-pi-zero-waters-your-plants-and-record
 > Great build of the nutrient pump system done on a budget. Fully compatible with mycodo.
 https://www.anyleaf.org/blog/project:-building-an-automatic-ph-doser
 
+### Plant nutrients and ppm for lettuce
+
+A brief power point showing ideal growing conditions for lettuce as well as equations for converting PPM and EC.
+
+https://www.purdue.edu/hla/sites/cea/wp-content/uploads/sites/15/2017/04/Nutrition-and-Light-Requirement-of-Lettuce.pdf
+
+### Plant Needs Chart
+
+Large list of plants and the conditions they thrive in. The EC will need to be converted to match what the atlas sensor is giving out for measurements. 
+
+https://happyhydrofarm.com/ph-ec-hydroponic-vegetable/
 
 # Install guides and code 
-
 
 ## Design project 1 
 
