@@ -1,4 +1,4 @@
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/40ae5840126411ec9bf2ebe8b54215a1.map.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/40ae5840126411ec9bf2ebe8b54215a1.map.png)
 
 
 # Notes From Mind Map
