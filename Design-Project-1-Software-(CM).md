@@ -1,6 +1,6 @@
 ## PI Hub
 
-### MYKodo
+### MYKodo DEPRECIATED (See [[Thingspeak]])
 
 The installation with the following commands. This may take some time.
 
