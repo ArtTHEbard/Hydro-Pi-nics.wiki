@@ -27,5 +27,4 @@
 * [[Topic ideas]]
 * [[Research]]
 * [[Buy-list]]
-* [[Blue Prints]]
 * [[MindMap]]
