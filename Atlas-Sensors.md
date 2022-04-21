@@ -1,5 +1,7 @@
 > The Atlas Ph, Temperature, and Conductivity sensor is the most expensive part of the build, but luckily is painless to set up, given that the operator is knowledgeable about Arduino boards. The sensor itself is a preconstructed device consisting of an Arduino board CPU with inputs for three sensors that come with the kit. A wifi chip is also included that allows the sensor to communicate the data over a wireless signal to ThingSpeak. 
 
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/Wi-Fi-Hydropnics-Meter-Kit-02-3.jpg)
+
 ## Setup 
 ### Configure
 * Once a ThingSpeak account has been made, create a New Channel. Name it Atlas Sensors. Name Field 1 "ph", Field 2 "EC (uS/cm), and Field 3 "Temp (C)". 
