@@ -12,14 +12,14 @@ This section shows the step down from 2" to 3/4" pvc that will drain into our ba
 
 The water distribution system is a floraflex quick disconnect pipe system that has 8 feed tubes. we have 2 tubes running into each growing pipe. The floraflex is piped directly to the pump in the basin and the flow sensor is integrated into the pipe so we can monitor exactly how much water is flowing into the grow pipes. Currently we are using 4 pipes to grow but this system has capacity for 8 separate outputs.
 
-image of the floraflex
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/PXL_20220323_150653984.PORTRAIT.jpg)
 
 
 
 An addition framework of pvc pipes was used to create  a framework for us to elevate the growing lights. These two lights are seedling lights, one is running on an internal timer to turn it on and off, the other is being controlled by a simple electrical time. Ideally the lights would be replaced with a more comprehensive grow light that it run in conjunction with smart power strip that we can control with thingspeak or another IoT management system. 
 
-image of full build
 
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/build.jpg)
 
 The sensors and pi systems required to run everything are placed inside of 2 water resistant boxes that can be easily relocated.
 
