@@ -21,6 +21,8 @@ April 18th
 
 April 22th Harvest
 ![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/apr21.jpg)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/harvest.jpg)
+
 ## Follow up crop
 
 For the first grow cycle we chose Bok choy, this however will be replaced with a lettuce variety and in turn basil. In the future I would like to see a constant harvest style growing system where each week we can pull fresh produce from the system. 
