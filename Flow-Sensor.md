@@ -1,7 +1,7 @@
 ## Configuration
 This sensor is used to measure the flow of water running through the system and to ensure that water is constantly flowing, which is crucial to the operation of the hydroponic system. 
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220217_163049377.MP.jpg)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/PXL_20220217_163049377.MP.jpg)
 
 The following code was used to initially test the sensor and to pipe the data up to ThingSpeak:
 ```
@@ -54,10 +54,10 @@ After seeing that this code was successful, run the Python script using `python 
 
 ## Mycodo Integration (DEPRECIATED)
 In order to integrate the sensor into the Mycodo Software, we navigated to the Data -> Inputs section and selected Generic Hall Flow Meter from the drop down menu.
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/flow-input.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/flow-input.png)
 We used the following settings according to the flow sensors data chart. 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/flow-meas.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/flow-meas.png)
 Once that configuration was complete, I went to our dashboard and added a new Gauge (Solid) widget to the dashboard. I entered the following settings into the widget configuration. 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/flow-settings.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/flow-settings.png)
 Once this was complete, my dashboard widget accurately displayed the sensor data coming from the flow sensor. 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/flow%20dash.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/flow%20dash.png)
