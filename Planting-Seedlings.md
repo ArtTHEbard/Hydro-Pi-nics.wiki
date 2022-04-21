@@ -6,17 +6,23 @@ Our first round of seedlings we sowed was Bok choy (also known as Pak Choi). To 
 
 Once the Seedlings show there first set of true leaves they are ready to be transitioned into the system. This is as simply as breaking apart the rockwool bricks and placing one in each slot in the system. Once the plants are in the hydroponics system you may need to monitor the lighting and adjust it as young plants may need more or less light depending on how intense the lighting is.
 
-image of the true leaves/
-
+March 23rd
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/baby.jpg)
 
 ## Replenishing the system
 
 The system can be used for constant harvest or one large harvest. Currently the Bok Choy is all going to be harvested at once since it was all planted at the same time. If you want consistent harvests simply stager your seedling planting and time it so that as you pull out plants you can insert new seedlings to take their place. this could be done on a roughly  4 week cycle dependent on the growth rate of your chosen crop.
 
-Image of full plants
+March 28th
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/28th.jpg)
 
+April 18th
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/apr18.jpg)
+
+April 22th Harvest
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/apr21.jpg)
 ## Follow up crop
 
 For the first grow cycle we chose Bok choy, this however will be replaced with a lettuce variety and in turn basil. In the future I would like to see a constant harvest style growing system where each week we can pull fresh produce from the system. 
 
-image of lettuce seedlings
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/lettuc.jpg)
