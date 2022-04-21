@@ -15,18 +15,18 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
 ### Initial Configuration
 * Using a hard connection between my laptop and the NetGate's LAN port, I utilized the PFSense web configuration wizard by browsing to 192.168.1.1. 
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Screenshot%202021-09-22%20074946.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/Screenshot%202021-09-22%20074946.png)
   * Logged in using default PFSense credentials. 
 * Changed the Admin Password.
 * Configured the WAN interface to use a DHCP address, while the LAN is set to use static addresses within the 192.168.1.0/24 network scheme (See table above). 
 * Named the device FW01 and set up a basic domain, hydro.lan. 
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Screenshot%202021-09-22%20075118.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/Screenshot%202021-09-22%20075118.png)
 * Enabled DNS resolving using the WAN interface. 
 * Kept the rest of the configuration defaults. 
 * Used the Web interface to Update the PFSense software to the latest stable version. 
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Screenshot%202021-09-22%20162209.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/Screenshot%202021-09-22%20162209.png)
 
 ### VPN Configuration
 * Configured the NetGate to support VPN connections using OpenVPN. 
@@ -34,7 +34,7 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
   * System -> Certificate Manager -> CA
   * Selected "Add", filled in required information. 
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn.5.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/vpn.5.png)
 * Created an OpenVPN server certificate
   * System -> Certificate Manager -> Certificates
   * Selected "Add"
@@ -54,7 +54,7 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
   * Set the Local Network to 192.168.1.0/24 
   * Selected the option to create firewall rules for VPN. 
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn1.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/vpn1.png)
 * Created OpenVPN Client
   * VPN -> OpenVPN -> Clients
   * Selected Add
@@ -62,7 +62,7 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
   * Set a VPN username and password.
   * Under Advanced Settings, selected IPv4 only for Gateway creation.
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn2.png) 
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/vpn2.png) 
 * Installed required packages
   * System -> Package Manager -> Available Packages
   * Searched for OpenVPN and installed the `openvpn-client-export` package.
@@ -73,14 +73,14 @@ Our second goal is to install Mykodo and Cockpit on Pi-Hub and Management-Pi, re
   * Matched Username and Password to account created with the VPN Clinet
   * Selected to create a new user certificate.
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn3.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/vpn3.png)
 * Exported User settings
   * VPN -> OpenVPN
   * Selected the "Client Export" Tab
   * Selected the Current Windows Installer 64bit option
   * Ran the .exe on my computer to install OpenVPN with preconfigured settings. 
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/vpn5.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/vpn5.png)
 ### Firewall Rules
 * Firewall rule creation process:
   * Firewall -> Rules
