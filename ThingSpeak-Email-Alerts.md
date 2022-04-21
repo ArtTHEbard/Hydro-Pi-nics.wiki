@@ -55,5 +55,5 @@ end
 
 ### ThingSpeak Reacts
 Next, navigate to Apps > React. Select New. You will need to create a React entry for both the High and Low alerts. Enter the following settings for the React.
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/image_2022-04-04_134326.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/image_2022-04-04_134326.png)
 Change the values depending on the field and values. Both the High and Low React can use the same Analysis you created for each field. 
