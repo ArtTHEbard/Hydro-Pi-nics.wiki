@@ -17,22 +17,22 @@ while True:
 time.sleep(0.2)
 ```
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220212_182122083.MP.jpg)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/PXL_20220212_182122083.MP.jpg)
 
 ### MyCodo Configuration (DEPRECIATED)
 In the Mycodo software, navigate to the Setup --> Input. In the Select Input dropdown, select "Raspberry Pi: GPIO State Sensor". 
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/inputs.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/inputs.png)
 
 Once the Input adds to the list, select the cog icon and input the following settings.
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/settings.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/settings.png)
 
 Select the Data Tab and Navigate to the default dashboard or the dashboard you created.  Select Add Widget. Enter the following Widget settings, and select Save. 
 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/Dash.png)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/Dash.png)
 
 ### Install
 Using rubber gromets, we installed the float sensor in the side of our water basin through a hole we drilled. After testing the basin with standing water, we used FlexSeal to ensure that the sensor inclusion did not compromise the watertightness of the basin. 
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220217_163035091.MP.jpg)
-![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/PXL_20220217_163040464.MP.jpg)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/PXL_20220217_163035091.MP.jpg)
+![](https://github.com/ArtTHEbard/Hydro-Pi-nics/blob/main/pics/PXL_20220217_163040464.MP.jpg)
