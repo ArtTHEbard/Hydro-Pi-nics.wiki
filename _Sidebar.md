@@ -9,6 +9,7 @@
 * [Implementation Project 1](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/IMP1)
 * [Implementation Project 2](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/IMP2)
 * [Implementation Project 3](https://github.com/ArtTHEbard/Hydro-Pi-nics/wiki/IMP-3:-Monitoring)
+* [[Implementation Project 4]]
 
 ## Weekly Update and Notes
 
