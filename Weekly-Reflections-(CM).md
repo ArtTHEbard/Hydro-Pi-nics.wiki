@@ -39,3 +39,7 @@ This was a big week for our project for the first time the system ran the entire
 
 # Week 12
 This week went by with not much change our project is very close to being finished. Sam and I have been working on polishing documentation as well as writing down all of the possible improvements to the project. The plants are happy and healthy and we had to add more water to the system other than that things are wrapping up for the most part.
+
+# Week 13
+
+Everything is wrapping up and the system is functioning well. We harvested and consumed a few of the plants to make room for the next set of plants. Our documentation is all polished and up to date. We now just need to make a power point presentation for Thursday and harvest the rest of the greens to show the class. Tomorrow I am giving an overview to the person who will be picking up this project after we leave. It has been a super fun and educational project and im very happy with everything we accomplished and learned. 
