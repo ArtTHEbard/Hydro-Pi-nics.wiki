@@ -23,3 +23,6 @@ This week was the first week that the grow setup truly ran by itself, without us
 
 # Week 12
 This week was the slowest week for the project, as we are in our monitor phase and waiting for a harvest. We have been working hard on documentation and fleshing out future paths for the project, as well as personally making contacts on the lower classes as potential candidates to carry the project forward into the future. Our next step forward is going to be an overhaul of accounts and passwords in the system to begin to scrub Connor and I's personal presence from the project, in order to instil a more universal account and password scheme to pass on to future project managers.
+
+# Week 13
+I cant believe that Capstone is over. Just about anyway. Its crazy how fast this has flown by and how successful our project has been. I'm really happy with how the plants have been growing, and how our systems have been working lately. Everything is working optimally, and we are on track to have an edible salad for the class on Thursday! Our final step is to create a presentation to show off our hard work, and show it to the class!
